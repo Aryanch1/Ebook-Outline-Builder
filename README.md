@@ -7,3 +7,5 @@ Builds a chapter by chapter ebook outline from a topic and reader promise, with 
 Use the `/ebook-outline-builder` command followed by the details the skill needs, or ask in plain words.
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
